@@ -7,7 +7,7 @@ OUT="$SRC/build"
 APP="$OUT/GlobeTap.app"
 LABEL=local.globe-tap
 IDENTITY="GlobeTap Local Signing"
-VERSION=1.0
+VERSION=1.0.0
 
 rm -rf "$APP" "$OUT/dmg" "$OUT/GlobeTap.dmg"
 mkdir -p "$APP/Contents/MacOS" "$APP/Contents/Library/LaunchAgents"
